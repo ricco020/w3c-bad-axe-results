@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>axe-core results on the W3C BAD demo, before and after (raw data)</title>
+<meta name="description" content="Failing axe-core rules and element counts on the 8 pages of the W3C WAI Before and After demo, scanned 2026-12-12 05:39 UTC. CSV and JSON with selectors, CC BY 4.0.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Mono:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1a17;--paper:#f4efe6;--line:#d8cfbf;--accent:#b8401c;--ok:#2f6b3a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+h1{font-family:Fraunces,serif;font-size:clamp(28px,5vw,44px);line-height:1.1;margin:.2em 0 .4em}
+h2{font-family:Fraunces,serif;font-size:24px;margin-top:2em;border-top:2px solid var(--ink);padding-top:.6em}
+.k{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.big{display:flex;gap:24px;flex-wrap:wrap;margin:24px 0}.big div{border:1px solid var(--line);padding:14px 18px;background:#fff8}
+.big b{display:block;font-family:Fraunces,serif;font-size:36px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-family:"IBM Plex Mono",monospace;font-size:14px;background:#fff8}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:right}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+tr.t td{border-top:2px solid var(--ink)}.i-critical{color:var(--accent);font-weight:600}.i-serious{color:#8a5a00}
+code{font-family:"IBM Plex Mono",monospace;font-size:.9em}a{color:var(--accent)}
+.cta{border-left:4px solid var(--accent);padding:12px 16px;background:#fff8;margin:24px 0}
+footer{font-size:14px;color:#5a544b;margin-top:48px}
+</style></head><body><main>
+<p class="k">Open data · CC BY 4.0 · scanned 2026-12-12 05:39 UTC</p>
+<h1>What axe-core finds on the W3C “Before and After” demo</h1>
+<p>The W3C WAI demonstration site (<a href="https://www.w3.org/WAI/demos/bad/">w3.org/WAI/demos/bad</a>) is broken on purpose in its “before” version and repaired in its “after” version. Below are the failing axe-core 4.14.1 rules (WCAG 2.0 A/AA, 2.1 A/AA, 2.2 AA tags) for its 4 pages in both versions, with the number of failing elements.</p>
+<div class="big"><div><b>180</b>failing elements, before</div><div><b>8</b>failing elements, after</div><div><b>22</b>failure techniques in the W3C report for the before home page</div></div>
+<h2>Before (broken on purpose)</h2><div class="wrap"><table><thead><tr><th>axe rule</th><th>impact</th><th>home</th><th>news</th><th>tickets</th><th>survey</th><th>total</th></tr></thead><tbody>
+<tr><td><code>color-contrast</code></td><td class="i-serious">serious</td><td>2</td><td>·</td><td>9</td><td>·</td><td><b>11</b></td></tr>
+<tr><td><code>html-has-lang</code></td><td class="i-serious">serious</td><td>1</td><td>1</td><td>1</td><td>1</td><td><b>4</b></td></tr>
+<tr><td><code>image-alt</code></td><td class="i-critical">critical</td><td>33</td><td>39</td><td>26</td><td>24</td><td><b>122</b></td></tr>
+<tr><td><code>label</code></td><td class="i-critical">critical</td><td>·</td><td>·</td><td>·</td><td>11</td><td><b>11</b></td></tr>
+<tr><td><code>link-name</code></td><td class="i-serious">serious</td><td>7</td><td>4</td><td>4</td><td>4</td><td><b>19</b></td></tr>
+<tr><td><code>select-name</code></td><td class="i-critical">critical</td><td>1</td><td>1</td><td>1</td><td>2</td><td><b>5</b></td></tr>
+<tr><td><code>target-size</code></td><td class="i-serious">serious</td><td>2</td><td>2</td><td>2</td><td>2</td><td><b>8</b></td></tr>
+<tr class="t"><td>all rules</td><td></td><td>46</td><td>47</td><td>43</td><td>44</td><td><b>180</b></td></tr></tbody></table></div>
+<h2>After (repaired)</h2><div class="wrap"><table><thead><tr><th>axe rule</th><th>impact</th><th>home</th><th>news</th><th>tickets</th><th>survey</th><th>total</th></tr></thead><tbody>
+<tr><td><code>target-size</code></td><td class="i-serious">serious</td><td>2</td><td>2</td><td>2</td><td>2</td><td><b>8</b></td></tr>
+<tr class="t"><td>all rules</td><td></td><td>2</td><td>2</td><td>2</td><td>2</td><td><b>8</b></td></tr></tbody></table></div>
+<p>The only rule left on the “after” pages is <code>target-size</code>, on 2 elements of the W3C demo toolbar added around the demo, not on the demo content.</p>
+<h2>How to read it</h2>
+<p>An automated engine sees part of WCAG only. On the before home page, the W3C evaluation report lists 22 distinct failure techniques, axe-core flags 4 or 5 of them. A clean automated result is not a conformance claim: keyboard use, screen reader output and the meaning of alt texts still need a manual review.</p>
+<div class="cta">The scans were run with the free scanner at <a href="https://siteaccesscheck.com/?ref=ghpages-bad-data">siteaccesscheck.com</a> (same axe-core rules, no account). You can rerun any of these URLs, or your own page, and compare.</div>
+<h2>Files</h2>
+<ul><li><a href="axe-results.csv">axe-results.csv</a>: one row per page, version and failing rule, with the element count</li>
+<li><a href="axe-results.json">axe-results.json</a>: same data with rule description, help URL and CSS selectors</li>
+<li>Mirror with the same files: <a href="https://gitlab.com/ler.eric/w3c-bad-axe-results">gitlab.com/ler.eric/w3c-bad-axe-results</a></li>
+<li>Write-up with method: <a href="https://dev.to/ricco020/i-scanned-w3cs-deliberately-broken-demo-site-what-axe-core-finds-before-and-after-the-fix-1163">dev.to</a></li></ul>
+<footer>Data CC BY 4.0. The scanned pages belong to W3C.</footer>
+</main></body></html>
